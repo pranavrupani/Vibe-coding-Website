@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dopamine Vortex Clicker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee:wght@400&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="bg-gradient"></div>
+    <div id="bg-noise"></div>
+    <div id="bg-vignette"></div>
+    <div id="spiral-drift" aria-hidden="true"></div>
+    <div id="vortex-layer" aria-hidden="true">
+      <div class="hypno hypno-tl"><span class="hypno-orb"></span></div>
+      <div class="hypno hypno-tr"><span class="hypno-orb"></span></div>
+      <div class="hypno hypno-bl"><span class="hypno-orb"></span></div>
+      <div class="hypno hypno-br"><span class="hypno-orb"></span></div>
+      <div class="center-vortex"></div>
+    </div>
+    <div id="floating-field" aria-hidden="true"></div>
+    <div id="radial-layer" aria-hidden="true"></div>
+
+    <aside class="hud hud-left">
+      <div class="hud-card" id="streak-card">🔥 Streak: <span id="streak-value">0</span></div>
+      <div class="hud-card" id="combo-card">⚡ Combo x<span id="combo-value">1</span></div>
+    </aside>
+
+    <main class="center-stage">
+      <p class="subheading">Most people start things. Very few actually finish them. Attention is broken, consistency is rare, and motivation fades quickly. But every now and then, someone stays with it long enough to discover what’s waiting at the end. The question is simple — are you one of them?</p>
+      <p class="counter" id="counter">Clicks: 0 / 100</p>
+
+      <button id="clicker" aria-label="CLICK">CLICK</button>
+    </main>
+
+    <footer class="footer-line">Somewhere beyond the noise, a reward awaits those who keep going.</footer>
+
+    <aside class="hud hud-right">
+      <div class="hud-card progress-card">
+        <div class="progress-label">🎁 Reward Progress</div>
+        <div class="progress-track">
+          <div id="mystery-progress"></div>
+        </div>
+      </div>
+      <div class="hud-card" id="milestone-readout">Awaiting ignition...</div>
+    </aside>
+
+    <div id="popup-layer" aria-live="polite"></div>
+    <div id="particle-layer" aria-hidden="true"></div>
+    <div id="mega-layer" aria-live="polite"></div>
+    <div id="flash-layer" aria-hidden="true"></div>
+    <div id="emoji-rain" aria-hidden="true"></div>
+
+    <section id="milestone-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="milestone-title">
+      <div class="milestone-panel">
+        <p class="milestone-kicker">MILESTONE</p>
+        <h2 id="milestone-title"></h2>
+        <p id="milestone-message"></p>
+        <button id="milestone-continue" type="button">CONTINUE</button>
+      </div>
+    </section>
+
+    <section id="final-overlay" aria-live="assertive" aria-hidden="true">
+      <div class="final-line" id="final-line-one"></div>
+      <div class="final-line final-main" id="final-line-two"></div>
+      <div class="final-badge" id="final-badge"></div>
+      <div class="final-crown" id="final-crown">👑</div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
